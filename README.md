@@ -1,6 +1,5 @@
 #Expense Tracker
-
-#A simple python program that stores expenses in a csv file.Help to calculate total expense of the month.
+A simple python program that stores expenses in a csv file.Help to calculate total expense of the month.
 
 #Features
 
